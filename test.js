@@ -25,6 +25,11 @@ test('uses passed options', t => {
 	run(t, { baseline: 0.158203 }, 'p {@plumber;}');
 });
 
+test('accepts a leading decimal in gridHeight', t => {
+	const render = gridHeight => postcss([plugin({ gridHeight })]).process('p {@plumber;}').css;
+	t.is(render('.75rem'), render('0.75rem'));
+});
+
 //test.todo('overrides only passed options');
 
 // test for validations

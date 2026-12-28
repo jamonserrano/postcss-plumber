@@ -1,7 +1,7 @@
 const postcss = require('postcss');
 
 const pluginName = 'plumber';
-const unitRegExp = /^(\d+(?:\.\d+)?)([a-z]{1,4})$/;
+const unitRegExp = /^(\d*\.\d+|\d+)([a-z]{1,4})$/;
 const defaults = {
     fontSize: 2,
     gridHeight: '1rem',
